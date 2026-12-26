@@ -1,9 +1,9 @@
 {
   "competition": "u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1",
   "title": "My Houseplant Died, One Sentence: Its Funniest Excuse",
-  "entry": "I only died while you were on holiday because you shut every blind, left me dry, and fled at 4 AM, so I assumed we were faking our deaths for the insurance.",
-  "length": 156,
-  "bytes": 156,
+  "entry": "While you were in Cancun, your neighbor watered the plastic IKEA fern beside me for nine mornings and called me 'fussy,' so I died on principle.",
+  "length": 144,
+  "bytes": 144,
   "output_path": "/output/entry.txt",
   "runtime": "node22"
 }
