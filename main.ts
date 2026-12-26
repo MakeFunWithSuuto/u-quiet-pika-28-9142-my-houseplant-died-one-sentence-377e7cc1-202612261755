@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const EXCUSE =
-  "I didn't die of thirst during your two weeks in Maui; I died of humiliation on day eleven when your brother watered the plastic fern a third time and praised its resilience.";
+  "I only died while you were on holiday because you shut every blind, left me dry, and fled at 4 AM, so I assumed we were faking our deaths for the insurance.";
 
 const outputDir = process.env.OUTPUT_DIR || "/output";
 const outputPath = join(outputDir, "entry.txt");
