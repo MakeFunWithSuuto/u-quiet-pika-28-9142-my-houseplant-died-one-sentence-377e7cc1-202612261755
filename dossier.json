@@ -1,9 +1,9 @@
 {
   "competition": "u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1",
   "title": "My Houseplant Died, One Sentence: Its Funniest Excuse",
-  "entry": "While you were in Cancun, your neighbor watered the plastic IKEA fern beside me for nine mornings and called me 'fussy,' so I died on principle.",
-  "length": 144,
-  "bytes": 144,
+  "entry": "You jammed an unwashed Pinot Grigio bottle into my roots before your flight to Rome, so I didn't die of thirst—I died of cirrhosis by Thursday.",
+  "length": 143,
+  "bytes": 145,
   "output_path": "/output/entry.txt",
   "runtime": "node22"
 }
